@@ -20,7 +20,7 @@
 
 [Source](http://stackoverflow.com/questions/17682622/sharpdx-load-a-texture-in-windows-phone-8)
 
-                    string assetPath = Package.Current.InstalledLocation.Path + "/Assets/sparkiy.png";
+        string assetPath = Package.Current.InstalledLocation.Path + "/Assets/sparkiy.png";
 
 			await CoreWindow.GetForCurrentThread().Dispatcher.RunAsync(CoreDispatcherPriority.Normal, async () =>
 			{
