@@ -17,3 +17,5 @@
     
         return texture;
     }
+
+[Source](http://stackoverflow.com/questions/17682622/sharpdx-load-a-texture-in-windows-phone-8)
