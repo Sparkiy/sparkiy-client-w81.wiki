@@ -1,3 +1,6 @@
+### Calling Lua functions generic function
+(http://www.lua.org/pil/25.3.html)[http://www.lua.org/pil/25.3.html]
+
 ### Loading *.png and other formats to the texture for DX rendering
 
     public static Texture2D FromImage(BitmapImage image, GraphicsDevice device)
