@@ -52,3 +52,12 @@ function Draw()
     text("Hello from sparkiy", 100, 160)
 end
 ```
+
+### Translate
+
+```lua
+function Draw()
+    translate(100, 100)
+    rect(0, 0, 50, 50)
+end
+```
