@@ -37,6 +37,7 @@ function Draw()
     circle(150, 525, 50)
 end
 ```
+
 ### Text
 
 ```lua
@@ -81,6 +82,8 @@ function Draw()
     rect(0, 0, 100, 100)
 end
 ```
+
+### Style
 
 ```lua
 function Draw()
