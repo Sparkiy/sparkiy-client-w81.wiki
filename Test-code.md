@@ -54,7 +54,7 @@ function Draw()
 end
 ```
 
-### Translate
+### Transform push/pop
 
 ```lua
 function Draw()
@@ -83,7 +83,7 @@ function Draw()
 end
 ```
 
-### Style
+### Style push/pop
 
 ```lua
 function Draw()
