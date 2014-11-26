@@ -57,7 +57,27 @@ end
 
 ```lua
 function Draw()
+    -- Test push&pop
     translate(100, 100)
-    rect(0, 0, 50, 50)
+    rect(0, 0, 100, 100)
+    pushTransform()
+    resetTransform()
+    rect(0, 0, 100, 100)
+    popTransform()
+    rect(100, 100, 100, 100)
+    translate(100, 100)
+    rect(100, 100, 100, 100)
+    
+    -- Test save
+    saveTransform("test")
+
+    -- Check if we are at 0
+    resetTransform()
+    rect(200, 0, 100, 100)
+
+    -- Test load
+    loadTransform("test")
+    translate(0, 200)
+    rect(0, 0, 100, 100)
 end
 ```
