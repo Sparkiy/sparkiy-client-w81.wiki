@@ -102,3 +102,19 @@ function Draw()
     rect(75, 75, 50, 50)
 end
 ```
+
+### Touch/Mouse 
+
+```lua
+x = 0
+y = 0
+
+function Draw()
+	circle(x, y, 50)
+end
+
+function Touched(a, b, c)
+	x = b
+	y = c
+end
+```
