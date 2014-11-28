@@ -118,3 +118,26 @@ function Touched(a, b, c)
 	y = c
 end
 ```
+
+### FPS counter
+
+```lua
+fps = 0
+fpsdelta = 0
+lastdelta = 0
+realfps = 0
+function Draw()
+    text(DELTA, 100, 100)
+    fps = fps + 1
+    text(fps, 100, 120)
+    fpsdelta = fpsdelta + (DELTA - lastdelta)
+    text(fpsdelta, 100, 140)
+    if fpsdelta > 1000 then 
+        fpsdelta = fpsdelta - 1000
+        realfps = fps
+        fps = 0
+    end
+    text(realfps, 100, 160)
+    lastdelta = DELTA
+end
+```
