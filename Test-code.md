@@ -147,21 +147,17 @@ end
 
 ```lua
 fps = 0
-fpsdelta = 0
-lastdelta = 0
-realfps = 0
+frameCounter = 0
+fpsDelta = 0
+
 function Draw()
-    text(DELTA, 100, 100)
-    fps = fps + 1
-    text(fps, 100, 120)
-    fpsdelta = fpsdelta + (DELTA - lastdelta)
-    text(fpsdelta, 100, 140)
-    if fpsdelta > 1000 then 
-        fpsdelta = fpsdelta - 1000
-        realfps = fps
-        fps = 0
+    fpsDelta = fpsDelta + DELTA
+    frameCounter = frameCounter + 1
+    if fpsDelta > 100 then 
+        fpsDelta = fpsDelta - 100
+        fps = frameCounter * 10 
+        frameCounter = 0
     end
-    text(realfps, 100, 160)
-    lastdelta = DELTA
+    text(fps, 20, 20)
 end
 ```
