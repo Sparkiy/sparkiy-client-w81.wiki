@@ -33,9 +33,14 @@ sudo cp samples/standalone.yml containers/app.yml
 
 Edit app.yml file `sudo nano containers/app.yml`
 
-    - `DISCOURSE_DEVELOPER_EMAILS` to `info@sparkiy.com`
-    - `DISCOURSE_HOSTNAME` to `talk.sparkiy.com`
-    - `DISCOURSE_SMTP_ADDRESS` to `smtp.mandrillapp.com`
-    - `DISCOURSE_SMTP_PORT` to `587`
-    - `DISCOURSE_SMTP_USER_NAME` to `aleksandar.toplek@sparkiy.com`
-    - `DISCOURSE_SMTP_PASSWORD` to API key from Mandrill app
+- `DISCOURSE_DEVELOPER_EMAILS` to `info@sparkiy.com`
+- `DISCOURSE_HOSTNAME` to `talk.sparkiy.com`
+- `DISCOURSE_SMTP_ADDRESS` to `smtp.mandrillapp.com`
+- `DISCOURSE_SMTP_PORT` to `587`
+- `DISCOURSE_SMTP_USER_NAME` to `aleksandar.toplek@sparkiy.com`
+- `DISCOURSE_SMTP_PASSWORD` to API key from Mandrill app
+
+Install discourse and start 
+
+    ./launcher bootstrap app
+    ./launcher start app
