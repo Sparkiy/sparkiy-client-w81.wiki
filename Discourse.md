@@ -11,6 +11,7 @@ Create new VM instance of `Docker on Ubuntu Server`
 - Location to `North Europe`
 
 Create 2GB swap file
+
 ```
 sudo install -o root -g root -m 0600 /dev/null /swapfile
 dd if=/dev/zero of=/swapfile bs=1k count=2048k
@@ -22,6 +23,7 @@ echo vm.swappiness = 10 | sudo tee -a /etc/sysctl.conf
 ```
 
 Get Discourse
+
 ```
 sudo mkdir /var/discourse
 sudo git clone https://github.com/discourse/discourse_docker.git /var/discourse
@@ -30,6 +32,7 @@ sudo cp samples/standalone.yml containers/app.yml
 ```
 
 Edit app.yml file `sudo nano containers/app.yml`
+
     - `DISCOURSE_DEVELOPER_EMAILS` to `info@sparkiy.com`
     - `DISCOURSE_HOSTNAME` to `talk.sparkiy.com`
     - `DISCOURSE_SMTP_ADDRESS` to `smtp.mandrillapp.com`
