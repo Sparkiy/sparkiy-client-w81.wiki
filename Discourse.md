@@ -2,5 +2,37 @@
 
 We are using [Microsoft Azure](http://portal.azure.com) as Cloud infrastructure provider. 
 
+Create new VM instance of `Docker on Ubuntu Server`
+- Host Name to `discourse`
+- User Name to `sparkiy`
+- Network Settings: domain name to `discourse-sparkiy.cloudapp.net`
+- Storage Account: create new account named `discoursesparkiystorage.core.windows.net`
+- Resource Group: select already existing group `Web`
+- Location to `North Europe`
 
+Create 2GB swap file
+```
+sudo install -o root -g root -m 0600 /dev/null /swapfile
+dd if=/dev/zero of=/swapfile bs=1k count=2048k
+mkswap /swapfile
+swapon /swapfile
+echo "/swapfile       swap    swap    auto      0       0" | sudo tee -a /etc/fstab
+sudo sysctl -w vm.swappiness=10
+echo vm.swappiness = 10 | sudo tee -a /etc/sysctl.conf
+```
 
+Get Discourse
+```
+sudo mkdir /var/discourse
+sudo git clone https://github.com/discourse/discourse_docker.git /var/discourse
+cd /var/discourse
+sudo cp samples/standalone.yml containers/app.yml
+```
+
+Edit app.yml file `sudo nano containers/app.yml`
+    - `DISCOURSE_DEVELOPER_EMAILS` to `info@sparkiy.com`
+    - `DISCOURSE_HOSTNAME` to `talk.sparkiy.com`
+    - `DISCOURSE_SMTP_ADDRESS` to `smtp.mandrillapp.com`
+    - `DISCOURSE_SMTP_PORT` to `587`
+    - `DISCOURSE_SMTP_USER_NAME` to `aleksandar.toplek@sparkiy.com`
+    - `DISCOURSE_SMTP_PASSWORD` to API key from Mandrill app
