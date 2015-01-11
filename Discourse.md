@@ -42,5 +42,5 @@ Edit app.yml file `sudo nano containers/app.yml`
 
 Install discourse and start 
 
-    ./launcher bootstrap app
-    ./launcher start app
+    sudo ./launcher bootstrap app
+    sudo ./launcher start app
