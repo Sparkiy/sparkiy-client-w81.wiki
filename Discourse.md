@@ -26,6 +26,15 @@ echo vm.swappiness = 10 | sudo tee -a /etc/sysctl.conf
 
 `sudo dpkg-reconfigure -plow unattended-upgrades `
 
+**Enable firewall**
+
+```
+ufw allow http
+ufw allow https
+ufw allow ssh
+ufw enable
+```
+
 **Get Discourse**
 
 ```
