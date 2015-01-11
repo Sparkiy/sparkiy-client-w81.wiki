@@ -22,6 +22,10 @@ sudo sysctl -w vm.swappiness=10
 echo vm.swappiness = 10 | sudo tee -a /etc/sysctl.conf
 ```
 
+Enable automatic updates for Ubuntu
+
+`sudo dpkg-reconfigure -plow unattended-upgrades `
+
 Get Discourse
 
 ```
