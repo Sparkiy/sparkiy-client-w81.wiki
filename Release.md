@@ -1,0 +1,14 @@
+### Before release checklist
+
+```
+- [ ] Build packages
+- [ ] Change description (what's new notes)
+```
+
+### After release checklist
+
+```
+- [ ] Bump version
+- [ ] Set new version on home page
+- [ ] Set next release timer
+```
