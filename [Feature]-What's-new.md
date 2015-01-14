@@ -16,5 +16,5 @@ https://api.github.com/repos/Sparkiy/sparkiy-client/contents/Changelogs/:client/
 
 `:client` determines to which client do changelogs belong (eg. _WindowsStore_)
 
-`:version` determines what version to retrieve changelogs for (eg. _1.3.0_) check out [Versioning] for more details about versions format
+`:version` determines what version to retrieve changelogs for (eg. _1.3.0_) check out [[Versioning]] for more details about versions format
 
