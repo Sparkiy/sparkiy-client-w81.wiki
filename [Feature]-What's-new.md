@@ -18,3 +18,12 @@ https://api.github.com/repos/Sparkiy/sparkiy-client/contents/Changelogs/:client/
 
 `:version` determines what version to retrieve changelogs for (eg. _1.3.0_) check out [[Versioning]] for more details about versions format
 
+To get all available changelogs, client must request if with following GET command:
+
+```
+https://api.github.com/repos/Sparkiy/sparkiy-client/contents/Changelogs/:client/
+```
+
+`:client` determines to which client do changelogs belong (eg. _WindowsStore_)
+
+This will return all available changelogs for requested client.
