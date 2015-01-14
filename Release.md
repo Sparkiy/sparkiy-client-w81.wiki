@@ -2,6 +2,7 @@
 
 ```
 - [ ] Build packages
+- [ ] Create changelog
 - [ ] Change description (what's new notes)
 ```
 
