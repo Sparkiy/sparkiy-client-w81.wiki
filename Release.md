@@ -10,7 +10,6 @@
 
 ```
 - [ ] Bump version
-- [ ] Set new version on home page
 - [ ] Set next release timer
 - [ ] Bump AppVeyour version
 ```
