@@ -77,3 +77,21 @@ Rebuild Discourse
     sudo git pull
     sudo ./launcher rebuild app
     sudo ./launcher start app
+
+## Reinstall
+
+Stop and Remove Discourse
+
+    sudo docker ps
+    sudo docker stop <container>
+    sudo docker rm <container>
+    cd /var
+    sudo rm -rf discourse
+
+Reinstall discourse
+
+    sudo mkdir discourse
+    sudo git clone https://github.com/discourse/discourse_docker.git /var/discourse
+    cd discourse
+    
+    
