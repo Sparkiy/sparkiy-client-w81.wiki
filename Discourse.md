@@ -59,3 +59,21 @@ sudo cp samples/standalone.yml containers/app.yml
     sudo ./launcher start app
 
 [Source Article](https://github.com/discourse/discourse/blob/master/docs/INSTALL-digital-ocean.md)
+
+## Update guide
+
+Install system updates
+
+    sudo apt-get update
+    sudo apt-get upgrade
+
+Reboot the machine (wait ~30s after shutdown)
+
+    sudo shutdown -r now
+
+Rebuild Discourse 
+
+    cd /var/discourse
+    sudo git pull
+    sudo ./launcher rebuild app
+    sudo ./launcher start app
