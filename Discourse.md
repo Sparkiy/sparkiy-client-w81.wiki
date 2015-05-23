@@ -22,10 +22,6 @@ sudo sysctl -w vm.swappiness=10
 echo vm.swappiness = 10 | sudo tee -a /etc/sysctl.conf
 ```
 
-**Enable automatic updates for Ubuntu**
-
-`sudo dpkg-reconfigure -plow unattended-upgrades `
-
 **Enable firewall**
 
 ```
@@ -46,7 +42,7 @@ sudo cp samples/standalone.yml containers/app.yml
 
 **Edit app.yml file `sudo nano containers/app.yml`**
 
-- `DISCOURSE_DEVELOPER_EMAILS` to `info@sparkiy.com`
+- `DISCOURSE_DEVELOPER_EMAILS` to `aleksandar.toplek@sparkiy.com,info@sparkiy.com`
 - `DISCOURSE_HOSTNAME` to `talk.sparkiy.com`
 - `DISCOURSE_SMTP_ADDRESS` to `smtp.mandrillapp.com`
 - `DISCOURSE_SMTP_PORT` to `587`
@@ -62,36 +58,12 @@ sudo cp samples/standalone.yml containers/app.yml
 
 ## Update guide
 
-Install system updates
-
-    sudo apt-get update
-    sudo apt-get upgrade
-
-Reboot the machine (wait ~30s after shutdown)
+Reboot the machine if required (wait ~30s after shutdown)
 
     sudo shutdown -r now
 
 Rebuild Discourse 
 
     cd /var/discourse
-    sudo git pull
-    sudo ./launcher rebuild app
-    sudo ./launcher start app
-
-## Reinstall
-
-Stop and Remove Discourse
-
-    sudo docker ps
-    sudo docker stop <container>
-    sudo docker rm <container>
-    cd /var
-    sudo rm -rf discourse
-
-Reinstall discourse
-
-    sudo mkdir discourse
-    sudo git clone https://github.com/discourse/discourse_docker.git /var/discourse
-    cd discourse
-    
+    sudo ./launcher rebuild app   
     
