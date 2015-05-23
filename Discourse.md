@@ -3,12 +3,6 @@
 We are using [Microsoft Azure](http://portal.azure.com) as Cloud infrastructure provider. 
 
 **Create new VM instance of `Docker on Ubuntu Server`**
-- Host Name to `discourse`
-- User Name to `sparkiy`
-- Network Settings: domain name to `discourse-sparkiy.cloudapp.net`
-- Storage Account: create new account named `discoursesparkiystorage.core.windows.net`
-- Resource Group: select already existing group `Web`
-- Location to `North Europe`
 
 **Create 2GB swap file**
 
