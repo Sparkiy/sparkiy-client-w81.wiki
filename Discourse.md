@@ -29,10 +29,10 @@ echo vm.swappiness = 10 | sudo tee -a /etc/sysctl.conf
 **Enable firewall**
 
 ```
-ufw allow http
-ufw allow https
-ufw allow ssh
-ufw enable
+sudo ufw allow http
+sudo ufw allow https
+sudo ufw allow ssh
+sudo ufw enable
 ```
 
 **Get Discourse**
